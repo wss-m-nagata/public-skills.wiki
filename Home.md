@@ -2,7 +2,7 @@
 
 **いま目指しているのは、計画が決まったIssueを1件選び、AIと開発を進め、人が確認した結果を同じIssueに戻すところまでを一巡させることです。**
 
-<img width="1672" height="941" alt="計画・開発・改善の3つのループ" src="https://github.com/user-attachments/assets/25a1c8b6-8dda-4f15-a93d-6dedd0aa3bbb" />
+<img height="500" alt="計画・開発・改善の3つのループ" src="https://github.com/user-attachments/assets/25a1c8b6-8dda-4f15-a93d-6dedd0aa3bbb" />
 
 *この図は、3つのループがつながったときの目標像です。すべてが実装済みという意味ではありません。*
 
